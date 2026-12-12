@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-font="loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.1-基本知识 · cy12的数学小组</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <link rel="preconnect" href="https://api.gitproxy.dev" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/fonts.js"></script>
+  <noscript>
+    <style>
+      html[data-font="loading"] .container { visibility: visible; }
+      html[data-font="loading"] .font-gate { display: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- 字体加载门：fonts.js 在字体就绪或失败时移除 data-font="loading" -->
+  <div class="font-gate" id="fontGate" role="status" aria-live="polite">
+    <p class="font-gate-text">正在加载…</p>
+  </div>
+  <div class="container article">
+    <nav class="article-top">
+      <a class="back-link" href="../../index.html">← 所有笔记</a>
+    </nav>
+
+    <header class="article-head">
+      <p class="eyebrow">NOTE 1.1</p>
+      <h1>1.1-基本知识</h1>
+      <p class="meta">2026-11-22</p>
+    </header>
+
+    <article class="content">
+      <h1>基本知识</h1>
+<h2>根式的基本性质</h2>
+<p>这一部分比较好理解。</p>
+<div class="math-display"><span class="math" data-tex="%5Csqrt%7Ba%7D%5Ccdot%5Csqrt%7Bb%7D%3D%5Csqrt%7Bab%7D"></span></div>
+<div class="math-display"><span class="math" data-tex="%5Cfrac%7B%5Csqrt%7Ba%7D%7D%7B%5Csqrt%7Bb%7D%7D%3D%5Csqrt%7B%5Cfrac%7Ba%7D%7Bb%7D%7D"></span></div>
+<h2>根式化简</h2>
+<p>我们一般将分母含根号的根式化简。例如：</p>
+<div class="math-display"><span class="math" data-tex="%5Cfrac%7Bb%7D%7B%5Csqrt%7B2a%7D%7D"></span></div>
+<p>为了使分母不含根号，可以上下同乘<span class="math" data-tex="%5Csqrt%7B2a%7D"></span>:</p>
+<div class="math-display"><span class="math" data-tex="%5Cfrac%7Bb%7D%7B%5Csqrt%7B2a%7D%7D%3D%5Cfrac%7Bb%5Csqrt%7B2a%7D%7D%7B2a%7D"></span></div>
+    </article>
+
+    <nav class="note-nav" aria-label="文章导航"><a class="is-prev" href="../4-七上到八上课本.html"><span class="nav-label">← 上一篇</span><span class="nav-title">七上到八上课本</span></a><a class="is-home" href="../../index.html"><span class="nav-label">目录</span><span class="nav-title">返回首页</span></a><a class="is-next" href="./1.2-求根和求根公式.html"><span class="nav-label">下一篇 →</span><span class="nav-title">1.2-求根和求根公式</span></a><button class="is-top" type="button" data-scroll-top><span class="nav-label">顶端</span><span class="nav-title">回到顶部 ↑</span></button></nav>
+  </div>
+
+  <script src="../../assets/site.js"></script>
+  <script>
+    /* 渲染正文中的数学公式（content 由 generate.js 生成，.math 元素带 data-tex） */
+    function renderMath(el) {
+      el.querySelectorAll('[data-tex]').forEach(function (n) {
+        var tex = decodeURIComponent(n.dataset.tex);
+        var display = n.closest('.math-display') !== null;
+        try {
+          katex.render(tex, n, { displayMode: display, throwOnError: false });
+        } catch (e) { n.textContent = tex; }
+      });
+    }
+    if (typeof katex !== 'undefined') {
+      renderMath(document.querySelector('.content'));
+    } else {
+      document.querySelector('script[src*="katex.min.js"]').addEventListener('load', function () {
+        renderMath(document.querySelector('.content'));
+      });
+    }
+  </script>
+</body>
+</html>

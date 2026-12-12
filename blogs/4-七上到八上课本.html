@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-font="loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>七上到八上课本 · cy12的数学小组</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <link rel="preconnect" href="https://api.gitproxy.dev" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/fonts.js"></script>
+  <noscript>
+    <style>
+      html[data-font="loading"] .container { visibility: visible; }
+      html[data-font="loading"] .font-gate { display: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- 字体加载门：fonts.js 在字体就绪或失败时移除 data-font="loading" -->
+  <div class="font-gate" id="fontGate" role="status" aria-live="polite">
+    <p class="font-gate-text">正在加载…</p>
+  </div>
+  <div class="container article">
+    <nav class="article-top">
+      <a class="back-link" href="../index.html">← 所有笔记</a>
+    </nav>
+
+    <header class="article-head">
+      <p class="eyebrow">NOTE 04</p>
+      <h1>七上到八上课本</h1>
+      <p class="meta">2026-11-20</p>
+    </header>
+
+    <article class="content">
+      <h1>七上到八上沪教版数学课本资源（点击下载）</h1>
+<p><a href="https://api.gitproxy.dev/github.com/cy12mc/cy12mc.github.io/releases/download/1.1/7one.pdf">新版七上</a> <a href="https://api.gitproxy.dev/github.com/cy12mc/cy12mc.github.io/releases/download/7.2/7two.pdf">新版七下</a></p>
+
+<p><a href="https://api.gitproxy.dev/github.com/cy12mc/cy12mc.github.io/releases/download/8.1/8one.pdf">新版八上</a></p>
+    </article>
+
+    <nav class="note-nav" aria-label="文章导航"><a class="is-prev" href="./3-平面直角坐标系.html"><span class="nav-label">← 上一篇</span><span class="nav-title">平面直角坐标系</span></a><a class="is-home" href="../index.html"><span class="nav-label">目录</span><span class="nav-title">返回首页</span></a><a class="is-next" href="./1-一元二次方程/1.1-基本知识.html"><span class="nav-label">下一篇 →</span><span class="nav-title">1.1-基本知识</span></a><button class="is-top" type="button" data-scroll-top><span class="nav-label">顶端</span><span class="nav-title">回到顶部 ↑</span></button></nav>
+  </div>
+
+  <script src="../assets/site.js"></script>
+  <script>
+    /* 渲染正文中的数学公式（content 由 generate.js 生成，.math 元素带 data-tex） */
+    function renderMath(el) {
+      el.querySelectorAll('[data-tex]').forEach(function (n) {
+        var tex = decodeURIComponent(n.dataset.tex);
+        var display = n.closest('.math-display') !== null;
+        try {
+          katex.render(tex, n, { displayMode: display, throwOnError: false });
+        } catch (e) { n.textContent = tex; }
+      });
+    }
+    if (typeof katex !== 'undefined') {
+      renderMath(document.querySelector('.content'));
+    } else {
+      document.querySelector('script[src*="katex.min.js"]').addEventListener('load', function () {
+        renderMath(document.querySelector('.content'));
+      });
+    }
+  </script>
+</body>
+</html>

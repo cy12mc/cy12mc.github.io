@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-font="loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>平面直角坐标系 · cy12的数学小组</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <link rel="preconnect" href="https://api.gitproxy.dev" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/fonts.js"></script>
+  <noscript>
+    <style>
+      html[data-font="loading"] .container { visibility: visible; }
+      html[data-font="loading"] .font-gate { display: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- 字体加载门：fonts.js 在字体就绪或失败时移除 data-font="loading" -->
+  <div class="font-gate" id="fontGate" role="status" aria-live="polite">
+    <p class="font-gate-text">正在加载…</p>
+  </div>
+  <div class="container article">
+    <nav class="article-top">
+      <a class="back-link" href="../index.html">← 所有笔记</a>
+    </nav>
+
+    <header class="article-head">
+      <p class="eyebrow">NOTE 03</p>
+      <h1>平面直角坐标系</h1>
+      <p class="meta">2026-11-21</p>
+    </header>
+
+    <article class="content">
+      <h1>平面直角坐标系</h1>
+<img src="svg-1795230841928.svg" alt="alt text">
+<h2>平面直角坐标系</h2>
+<p>如图，平面直角坐标系由两个垂直的数轴组成，分别称为<span class="math" data-tex="x"></span>轴和<span class="math" data-tex="y"></span>轴。</p>
+<h3>象限</h3>
+<p>平面直角坐标系将平面分为四个象限，分别称为第一象限、第二象限、第三象限和第四象限，图中已标注。</p>
+<h3>点的表示</h3>
+<p>点的坐标表示为<span class="math" data-tex="(x%2Cy)"></span>，其中<span class="math" data-tex="x"></span>和<span class="math" data-tex="y"></span>分别是点在<span class="math" data-tex="x"></span>轴和<span class="math" data-tex="y"></span>轴上的坐标，如图，蓝色点的坐标为<span class="math" data-tex="(1%2C2)"></span>。</p>
+<img src="svg-1795231201401.svg" alt="alt text">
+    </article>
+
+    <nav class="note-nav" aria-label="文章导航"><a class="is-prev" href="./2-函数与函数的应用.html"><span class="nav-label">← 上一篇</span><span class="nav-title">函数与函数的应用</span></a><a class="is-home" href="../index.html"><span class="nav-label">目录</span><span class="nav-title">返回首页</span></a><a class="is-next" href="./4-七上到八上课本.html"><span class="nav-label">下一篇 →</span><span class="nav-title">七上到八上课本</span></a><button class="is-top" type="button" data-scroll-top><span class="nav-label">顶端</span><span class="nav-title">回到顶部 ↑</span></button></nav>
+  </div>
+
+  <script src="../assets/site.js"></script>
+  <script>
+    /* 渲染正文中的数学公式（content 由 generate.js 生成，.math 元素带 data-tex） */
+    function renderMath(el) {
+      el.querySelectorAll('[data-tex]').forEach(function (n) {
+        var tex = decodeURIComponent(n.dataset.tex);
+        var display = n.closest('.math-display') !== null;
+        try {
+          katex.render(tex, n, { displayMode: display, throwOnError: false });
+        } catch (e) { n.textContent = tex; }
+      });
+    }
+    if (typeof katex !== 'undefined') {
+      renderMath(document.querySelector('.content'));
+    } else {
+      document.querySelector('script[src*="katex.min.js"]').addEventListener('load', function () {
+        renderMath(document.querySelector('.content'));
+      });
+    }
+  </script>
+</body>
+</html>
